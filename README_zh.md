@@ -6,15 +6,17 @@
 
 # ProtectMyAndroid (PMA)
 
-[![Latest release](https://img.shields.io/github/v/release/NKR00711/ProtectMyAndroid?color=0EA5E9&label=Release&style=for-the-badge)](https://github.com/NKR00711/ProtectMyAndroid/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/NKR00711/ProtectMyAndroid/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/NKR00711/ProtectMyAndroid/releases)
-[![Download](https://img.shields.io/badge/Download-Latest%20APK-3DDC84?logo=github&logoColor=fff&style=for-the-badge)](https://github.com/NKR00711/ProtectMyAndroid/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed?color=0EA5E9&label=Release&style=for-the-badge)](https://github.com/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed/releases)
+[![Download](https://img.shields.io/badge/Download-Latest%20APK-3DDC84?logo=github&logoColor=fff&style=for-the-badge)](https://github.com/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed/releases/latest)
 
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](#how-to-use)
 [![Framework required: Vector, LSPosed or LSPatch](https://img.shields.io/badge/Required-Vector%20%7C%20LSPosed%20%7C%20LSPatch-0EA5E9?style=for-the-badge)](#how-to-use)
 [![Xposed API 102](https://img.shields.io/badge/Xposed%20API-102-1D4ED8?style=for-the-badge)](#requirements)
 
 [![GitHub stars](https://img.shields.io/github/stars/NKR00711/ProtectMyAndroid?label=GitHub%20stars&color=0EA5E9&style=for-the-badge)](https://github.com/NKR00711/ProtectMyAndroid)
+[![Xposed Repo stars](https://img.shields.io/github/stars/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed?label=Xposed%20Repo%20stars&color=0EA5E9&style=for-the-badge)](https://github.com/Xposed-Modules-Repo/io.github.nkr00711.pmaxposed)
+[![Telegram](https://img.shields.io/badge/Telegram-PMAXposed-229ED9?logo=telegram&logoColor=fff&style=for-the-badge)](https://t.me/PMAXposed)
 [![Patreon](https://img.shields.io/badge/Patreon-DevEmperor-FF424D?logo=patreon&logoColor=fff&style=for-the-badge)](https://www.patreon.com/c/devemperor)
 [![Privacy](https://img.shields.io/badge/Privacy-按应用独立伪装-0284C7?style=for-the-badge)](#features)
 
@@ -214,4 +216,4 @@
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/chart?repos=NKR00711/ProtectMyAndroid&type=date&legend=top-left)](https://www.star-history.com/?repos=NKR00711%2FProtectMyAndroid&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/chart?repos=NKR00711/ProtectMyAndroid%2CXposed-Modules-Repo/io.github.nkr00711.pmaxposed&type=date&legend=top-left)](https://www.star-history.com/?repos=NKR00711%2FProtectMyAndroid%2CXposed-Modules-Repo%2Fio.github.nkr00711.pmaxposed&type=date&legend=top-left)
